@@ -1,0 +1,223 @@
+<!DOCTYPE html> <!--Doctype declaration to always put at the very beginning-->
+<html lang = "en">  <!--language attribute-->
+
+<head> <!--Metadata about the page you're building-->
+
+    <meta charset="UTF-8"> <!--Usually the charset that websites use-->
+    <meta name="author" content ="Sin">
+    <meta name="description" content="I was bored.">
+
+    <title>My First Web Page</title>
+
+    <link rel="icon" href="img/html5.png" type="image/x.icon"> <!--Rel:how it relates to the webpage, href: calling resources, type:what type of resource is this; icon on the tab-->
+    <link rel="stylesheet" href="main.css"> <!--Calls the css-->
+
+</head>
+
+<body> 
+
+    <header>
+        <h1>Hello World! Sembrek learning</h1> <!--Each page should just have one h1, shift alt down-->
+            <p>This is my first breakthrough!</p>
+    
+        <nav aria-label="primary navigation"> <!--navigation are for users-->
+            <ul>
+                <li><a href="#html">Reasons why i started</a></li>   
+                <li><a href="#vacation">Lil setback with good mem'ries</a></li>
+                <li><a href="#contact">Call me *winks*</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <hr> <!--Horizontal Rule/Visual Line-->
+
+    <main>
+    <article id="html">
+
+    <h2>I am not Aaron Burr!</h2> <!--Area of discussion-->
+        <p>I had a meltdown earlier with Ashlan and now I'm starting fr.</p>
+        
+        <img src="img/abur.jpg" alt="Smirking Aaron burr" title="Aaron burn" width="244" height="207"> <!--img src: where to get, alt:help assistive technology ttle: aint required floating text-->
+        
+        <section>
+        <h3>I am Eliza.</h3> <!--Subtopics-->
+        <img src="img/eliza.jpg" alt="Burnt bacon">
+        <p>I'm laying the foundations of my Hamilton Era: 
+       <!--br: line break, white space--> <br>&nbsp;&nbsp;&nbsp;.... I'm gonna make sure I win in life.</p><!--&nbsp; indention-->
+       <ol> <!--ordered list, doesnt have to be in a page, li included-->
+        <li>... Ashlan said, one step at a time. </li>
+        <li>... I really am doing this cause I'm tired of moping around.</li>
+        <li>... I use resources from <abbr title="Dave Gray"> <a href="https://www.youtube.com/watch?v=mJgBOIoGihA">DG</a></abbr></li> <!--Abbreviates; nice thing to have but not really accessible to all assisted technology-->
+        </ol> <!--a is an anchor and href is where you put the link. this is an absolute reference since its a full link-->
+        <aside> <!--Setting exta details that arent totally so important-->
+            <details> <!--Semantics that adds details to the thingy-->
+                <summary> Guess the <mark> number of hours </mark> I code per day</summary> <!--hidden paragraph that answers the main aside thingy-->
+                <p>I started at <time datetime="7:30"> 7:30 PM</time> and write code for <time datetime="PT4H">4 hours</time> every evening.</p>
+            </details>
+        </aside>
+        <br>
+        <table> <!--table that could be used in old timey structures of html-->
+            <caption>My Daily Schedule</caption> <!--Automatically captions the page and recenters itself-->
+            <thead> <!--Adds semantics-->
+            <tr>
+                <th>&nbsp;</th> <!--Adds a bit of space inside of le cell-->
+                <th scope="col">Time</th> <!--Table header-->
+                <th scope="col">Activity</th> <!--Scope is better than ID cause id makes them manually label all the other bishes too-->
+            </tr>
+            </thead>
+            <tbody> <!--Adds semantics-->
+            <tr> <!--Table row-->
+                <th scope="row">Evening</th>
+                <td> <!--Table data: Data cells-->
+                    <time datetime="19:30">7:30 PM</time>-<time datetime="00:30">12:30 AM</time>
+                </td>
+                <td>Write code</td>
+            </tr>
+            <tr> <!--Table row-->
+                <th scope="row">Break</th>
+                <td> <!--Table data: Data cells-->
+                    <time datetime="00:30">12:30 AM</time>-<time datetime="1:30">1:30 AM</time>
+                </td>
+                <td>Watch porn</td>
+            </tr>
+            <tr> <!--Table row-->
+                <th scope="row">Marriage time</th> 
+                <td> <!--Table data: Data cells-->
+                    <time datetime="1:30">1:30 AM</time>-<time datetime="5:30">5:30 AM</time>
+                </td>
+                <td>Ashlan Bonding</td>
+            </tr>
+            <tr>
+                <th>whatever this is</th>
+                <td rowspan="2">All other Times</td> <!--rowspan takes the width of 2 rows, Colspan: 2 columns-->
+                <td>Free Time</td> 
+            </tr>
+            <tr>
+                <th>Night</th>
+                <td>Sleep</td> 
+            </tr>
+            </tbody>
+            <tfoot>
+                <tr>
+                    <td colspan ="3">And that's what i do almost any day, eat, sleep, code, and watch porn.</td> <!--Adjust he colspan if unexpected boxes appear-->
+                </tr>
+            </tfoot>
+        </table>
+    
+    </section>
+
+    <hr>
+
+        <section>                            
+    <h2>I am gonna make my SEMBREK <em>worth it</em>.</h2> <!--em: emphasis/ italics-->
+    <p>I am gonna go and have a vacation back in my province tho.</p>
+    <p>I will be having my vacation from December 26 - January 4.</p>
+    </section>
+    </article>
+
+    <article id="vacation"> <!--Destination of links where i could let the thingies jump from one discussion to another-->
+    <h3>My Itenerary.</h3> 
+    <ul>
+    <li><p>My cousin and I will surely have the most fun!!</p></li>
+    <li>The ruins</li>
+    <li>Manok</li>
+    <li>Gilmore</li>
+    </ul>
+    <figure> <!--helps make captions-->
+        <img src="img/vacation.jpg" alt="Floating doggo"> 
+        <figcaption> Mood of the month!!</figcaption> <!--Captions for the image-->     
+        <p>
+            <code>&lt;h1&gt;Hello Daddies!!&lt;/h1&gt;</code> <!--when you want to showcase a snippet of code, you cant directly type <h1> cause itll apply to the page, you need to manually put the ampersand lt and gt to actually make that happen-->
+        </p>
+    </figure>
+
+    <h3>Places I want to go next</h3> 
+    <p>Cause I <strong>need</strong> more adventures!</p> <!--strong: bold-->
+    <dl><!--description list-->
+
+    <dt>Padis</dt> <!--description terms no indent, makingit seem like it is the key term-->
+    <dd>I've heard about the good things we could do here: </dd> <!--description details has an indent-->
+    
+    <dt>Padis</dt>
+    <dd>I've heard about the good things we could do here: </dd>
+    
+    </dl>
+</article>
+
+    <hr>
+
+    <article id="contact">
+        <h2>Contact me *winks*</h2>
+        <p>Need to keep your bed warm, sugar?</p>
+
+        <form action="https://httpbin.org/get" method='get'> <!--where we'll send the information, /get refers to the method were gonna use-->
+           <fieldset>
+            <legend>Personal information</legend>
+            <p>
+            <label for="firstName">First Name:</label> <!--Important that all of them match so no data discrepancies-->
+            <input type="text" name="firstName" id="firstName" placeholder="Ashlan" autocomplete="on" required autofocus> <!--placeholder: example data, autocomplete: remmeber inputs to suggest those, required: self explanatory, autofocus: flashing cursor-->
+            </p>
+            <p>
+            <label for="lastName">Last Name:</label> 
+            <input type="text" name="lastName" id="lastName" placeholder="Verathie" autocomplete="on" required autofocus> 
+            </p>
+            <p>
+            <label for="password">Password:</label> 
+            <input type="password" name="password" id="password" placeholder="Password" required autofocus> <!--no autocomp-->
+            </p>
+            <p>
+            <label for="coffee">Favorite coffee:</label> 
+            <select name="coffee" id="coffee" multiple size="5"> <!--dropdown-->
+                <optgroup label="Coffees"> <!--Organizes your dropdown-->
+                <option calue="Regular Coffee" selected>Regular Coffee</option>
+                <option calue="Iced Coffee">Iced Coffee</option>
+                </optgroup>
+                <optgroup label="Espresso Drinks">
+                <option calue="Latte">Latte</option>
+                <option calue="Cappuccino">Cappuccino</option>
+                <option calue="Cortado">Cortado</option>
+                <option calue="Macchiato">Macchiato</option>
+                </optgroup>
+                <option calue="Others">Others</option>
+            </select>
+            </p>
+            </fieldset>
+            <br>
+            <fieldset>
+                <legend>What is your favorite food?</legend>
+                <p>
+                    <input type="radio" name="food" id="tacos" value="tacos">
+                    <label for="tacos">Tacos</label>
+                </p>
+                <p>
+                    <input type="radio" name="food" id="steak" value="steak">
+                    <label for="steak">Steak</label>
+                </p>
+                <p>
+                    <input type="radio" name="food" id="Pizza" value="Pizza">
+                    <label for="Pizza">Pizza</label>
+                </p>
+                <p>
+                    <input type="radio" name="others" id="others" value="others">
+                    <label for="others">Others</label>
+                </p>
+            </fieldset>
+        </form>
+    </article>
+
+    </main>
+
+    <hr>
+
+    <footer>
+        <p>
+            &lt;&lt;&lt; <a href="about.html">Sin</a> &gt;&gt;&gt;<!--&:starts out of an html entity, lt:less than, gt:greater than-->
+        </p>
+
+        <p>
+            <a href="#">Back to Top</a>
+        </p>
+    </footer>
+</body>    
+
+</html> <!--Use https://validator.w3.org/ for validation-->
